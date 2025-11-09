@@ -24,11 +24,11 @@
 
                 if ($_SERVER["REQUEST_METHOD"] == "POST" )
                 {
-                    trim($name = $_POST["name"]);
-                    trim($email = $_POST["email"]);
-                    trim($message = $_POST["message"]);
-                }
-                $email = filter_var($email, FILTER_SANITIZE_EMAIL);
+                    $name  = trim($_POST["name"] ?? '');
+                    $email = trim($_POST["email"] ?? '');
+                    $body  = trim($_POST["message"] ?? '');
+
+                    $email = filter_var($email, FILTER_SANITIZE_EMAIL);
 
                     $errors = [];
                     if ($name === '')  { $errors[] = 'Name is required.'; }
@@ -39,6 +39,8 @@
                         $message = implode('<br>', $errors);
                         $messageClass = 'error';
                         echo '<p class="' . $messageClass . '">' . $message . '</p>';
+                    }
+                }
             ?>
     </main>
 
