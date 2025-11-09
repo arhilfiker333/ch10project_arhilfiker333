@@ -24,7 +24,7 @@
     <form action="confirm.php" method="post">
         <label for="fname">First Name:</label>
         <input type="text" id="fname" name="fname" /><br>
-        <input type="text" id="lname" name="lname" /><br>
+        <label for="lname">Last Name:</label>
         <input type="text" id="lname" name="lname" /><br>
         <input type="submit" value="Submit" />
     </form>
