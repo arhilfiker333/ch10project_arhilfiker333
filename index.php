@@ -22,24 +22,17 @@
                 11/09/25
             </p>
     <form action="confirm.php" method="post">
-        <label for="name">Name:</label>
-        <input type="text" id="name" name="name" /><br>
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required /><br>
 
-        <label for="email">Email:</label>
-        <input type="text" id="email" name="email" /><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required /><br>
 
-        <label for="message">Message:</label>
-        <input type="text" id="message" name="message" /><br>
+    <label for="message">Message:</label>
+    <input type="text" id="message" name="message" required /><br>
 
         <input type="submit" value="Submit" />
     </form>
-    <?php
-    if ($_SERVER["REQUEST_METHOD"] == "POST")
-    {
-        $name= $_POST["name"];
-    }
-    echo "<h2>Hello ".$name."!</h2>";
-    ?>
     </main>
     <footer>
     </footer>
