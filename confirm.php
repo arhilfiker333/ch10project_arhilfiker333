@@ -19,6 +19,9 @@
             </p>
 
             <?php
+                $message = '';
+                $messageClass = '';
+
                 if ($_SERVER["REQUEST_METHOD"] == "POST" )
                 {
                     trim($name = $_POST["name"]);
@@ -26,6 +29,16 @@
                     trim($message = $_POST["message"]);
                 }
                 $email = filter_var($email, FILTER_SANITIZE_EMAIL);
+
+                    $errors = [];
+                    if ($name === '')  { $errors[] = 'Name is required.'; }
+                    if ($email === '') { $errors[] = 'Email is required.'; }
+                    if ($body === '')  { $errors[] = 'Message is required.'; }
+
+                    if (!empty($errors)) {
+                        $message = implode('<br>', $errors);
+                        $messageClass = 'error';
+                        echo '<p class="' . $messageClass . '">' . $message . '</p>';
             ?>
     </main>
 
