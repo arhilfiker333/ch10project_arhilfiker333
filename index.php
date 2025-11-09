@@ -7,7 +7,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Building a Dynamic Form with PHP</title>
     <link rel="stylesheet" type="text/css" href="styles/main.css"/>
-    <link rel="stylesheet" type="text/css" href="styles/print.css" media="print"/>
     <script src="scripts/form-validation.js" defer></script>
 </head>
 <body>
