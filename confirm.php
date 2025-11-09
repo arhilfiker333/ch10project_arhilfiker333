@@ -25,8 +25,10 @@
                     trim($email = $_POST["email"]);
                     trim($message = $_POST["message"]);
                 }
+                $email = filter_var($email, FILTER_SANITIZE_EMAIL);
             ?>
     </main>
+
     <footer>
     </footer>
 </body>
