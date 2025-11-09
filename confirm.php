@@ -18,6 +18,15 @@
             <p>
                 11/09/25
             </p>
+
+            <?php
+                if ($_SERVER["REQUEST_METHOD"] == "POST" )
+                {
+                    $name = $_POST["name"];
+                    $email = $_POST["email"];
+                    $message = $_POST["message"];
+                }
+            ?>
     </main>
     <footer>
     </footer>
