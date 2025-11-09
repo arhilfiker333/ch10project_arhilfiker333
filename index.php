@@ -13,48 +13,26 @@
 <body>
     <header>
         <h1>Building a Dynamic Form with PHP</h1>
-        <nav>
-        <ul>
-            <li><a href=" ">Home</a></li>
-            <li><a href=" "># About</a></li>
-            <li><a href=" "># Contact</a></li>
-        </ul>
-    </nav>
     </header>
     <main>
-        <section>
-            <h2>Contact Form</h2>
-            <span class="">Required input fields are highlighted in red.</span>
-             <br /><br />
-             
-            <form action="#" method="post">
-                    <label for="name">Full Name:</label>
-                    <input type="text" id="name" name="name" class="required" required />
-                    <br /><br />
+            <p>
+                Aiden Hilfiker
+            </p>
+            <p>
+                11/09/25
+            </p>
+    <form action="confirm.php" method="POST">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
 
-                    <label for="email">Email Address:</label>
-                    <input type="email" id="email" name="email" class="required" required />
-                    <br /><br />
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
 
-                    <label for="reason">Reason for contact</label>
-                    <select id="reason" name="reason" class="required" required>
-                        <option value="">The Options</option>
-                        <option value="Option 1">Option 1</option>
-                        <option value="Option 2">Option 2</option>
-                        <option value="Option 3">Option 3</option>
-                </select>
-                <br />
-                <br />
-                <input type="button" id="submit-btn" value="Submit">
-            </form>
-            <p>Missing required fields: <span id="missing-count">3</span></p>
-        </section>
-        <section class="image-flex">
-            <figure>
-                <img src="media/Validation.png" alt="image 1" class="image-flex">
-                <figcaption>Validation Image.</figcaption>
-            </figure>
-        </section>
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="30" required></textarea><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
     </main>
     <footer>
     </footer>
