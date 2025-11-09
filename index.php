@@ -22,10 +22,15 @@
                 11/09/25
             </p>
     <form action="confirm.php" method="post">
-        <label for="fname">First Name:</label>
-        <input type="text" id="fname" name="fname" /><br>
-        <label for="lname">Last Name:</label>
-        <input type="text" id="lname" name="lname" /><br>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" /><br>
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email" /><br>
+
+        <label for="message">Message:</label>
+        <input type="text" id="message" name="message" /><br>
+
         <input type="submit" value="Submit" />
     </form>
     </main>
