@@ -22,9 +22,9 @@
             <?php
                 if ($_SERVER["REQUEST_METHOD"] == "POST" )
                 {
-                    $name = $_POST["name"];
-                    $email = $_POST["email"];
-                    $message = $_POST["message"];
+                    trim($name = $_POST["name"]);
+                    trim($email = $_POST["email"]);
+                    trim($message = $_POST["message"]);
                 }
             ?>
     </main>
