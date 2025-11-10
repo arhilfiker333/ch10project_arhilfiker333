@@ -9,6 +9,22 @@ body {
     background-color: rgb(25, 12, 199);
 }
 
-.required {
-    border: 2px solid #e6b800; 
+ input[type="text"],
+    input[type="email"],
+    textarea {
+        padding: 10px;
+        border: 1px solid;
+        border-radius: 6px;
+        font-size: 16px;
+    }
+input[type="submit"] {
+    padding: 10px 15px;
+    border: none;
+    font-size: 16px;
+}
+
+.success, .error {
+    padding: 10px;
+    border: 1px solid;
+    font-size: 16px;
 }
