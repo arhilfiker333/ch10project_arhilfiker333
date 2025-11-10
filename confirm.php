@@ -40,6 +40,13 @@
                         $messageClass = 'error';
                         echo '<p class="' . $messageClass . '">' . $message . '</p>';
                     }
+                    else {
+                        $safeName = htmlspecialchars($name, ENT_QUOTES, 'UTF-8');
+                        $safeBody = htmlspecialchars($body, ENT_QUOTES, 'UTF-8');
+                        $message = 'Thank you ' . $safeName . '. We received your message: ' . $safeBody;
+                        $messageClass = 'success';
+                        echo '<p class="' . $messageClass . '">' . $message . '</p>';
+                    }
                 }
             ?>
     </main>
