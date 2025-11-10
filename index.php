@@ -20,16 +20,18 @@
             <p>
                 11/09/25
             </p>
+    <!--creates form-->
     <form action="confirm.php" method="post">
+    <!--name category-->
     <label for="name">Name:</label>
     <input type="text" id="name" name="name" required /><br>
-
+    <!--email category-->
     <label for="email">Email:</label>
     <input type="email" id="email" name="email" required /><br>
-
+    <!--message category-->
     <label for="message">Message:</label>
     <input type="text" id="message" name="message" required /><br>
-
+    <!--defines input type and value as submit-->
         <input type="submit" value="Submit" />
     </form>
     </main>
