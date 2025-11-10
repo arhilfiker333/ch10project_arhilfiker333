@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -38,15 +39,20 @@
                     if (!empty($errors)) {
                         $message = implode('<br>', $errors);
                         $messageClass = 'error';
-                        echo '<p class="' . $messageClass . '">' . $message . '</p>';
+                        echo '<div class="' . $messageClass . '">' . $message . '</div>';
                     }
                     else {
                         $safeName = htmlspecialchars($name, ENT_QUOTES, 'UTF-8');
                         $safeEmail = htmlspecialchars($email, ENT_QUOTES, 'UTF-8');
                         $safeBody = htmlspecialchars($body, ENT_QUOTES, 'UTF-8');
-                        $message = 'Thank you ' . $safeName . ' (' . $safeEmail . '). We received your message: ' . $safeBody;
+                        $message = 'Thank you ' . $safeName . ' (' . $safeEmail . '). We received your message.';
                         $messageClass = 'success';
-                        echo '<p class="' . $messageClass . '">' . $message . '</p>';
+
+                        echo '<div class="' . $messageClass . '">' . $message . '</div>';
+                        
+                        echo '<div class="' . $messageClass . '"><strong>Name:</strong> ' . $safeName . '</div>';
+                        echo '<div class="' . $messageClass . '"><strong>Email:</strong> ' . $safeEmail . '</div>';
+                        echo '<div class="' . $messageClass . '"><strong>Message:</strong> ' . $safeBody . '</div>';
                     }
                 }
             ?>
